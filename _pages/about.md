@@ -48,6 +48,9 @@ Alex Crane, Brian Lavallee, Blair D. Sullivan, and Nate Veldt
 <br />
 
 ### Manuscripts
+- **Clique Aggregation in Hereditary Graph Classes**\
+Romain Bourneuf, Alex Crane, Dylan McKellips, Blair D. Sullivan, and Stéphan Thomassé\
+[arXiv preprint](https://arxiv.org/abs/2612.27179)
 - **Greedy Coloring and Simple Exponential Strengthenings of Brooks-Type Theorems**\
 Alex Crane, Carl Feghali, Felicia Lucke, Blair D. Sullivan, and Madelyn J. Warr\
 [arXiv preprint](https://arxiv.org/abs/2610.14374)
